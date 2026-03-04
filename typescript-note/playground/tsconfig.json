@@ -1,0 +1,234 @@
+{
+  "compilerOptions": {
+    // 指定源目录的 JavaScript 文件是否原样拷贝到编译后的目录
+    "allowJs": true,
+
+    // 允许import命令默认加载没有default输出的模块
+    "allowSyntheticDefaultImports": true,
+
+    // 设置是否允许存在不可能执行到的代码
+    "allowUnreachableCode": false,
+
+    // 设置是否允许存在没有用到的代码标签（label）
+    "allowUnusedLabels": false,
+
+    // 指定 TypeScript 项目的基准目录
+    // 默认是以 tsconfig.json 的位置作为基准目录，所以一般情况不需要使用该属性
+    "baseUrl": "./",
+
+    // 设置对 JS 文件同样进行类型检查
+    // 打开这个属性，也会自动打开allowJs，等同于在 JS 脚本的头部添加 // @ts-check命令
+    "checkJs": true,
+
+    // 设置是否允许循环依赖
+    "composite": true,
+
+    // 设置编译时是否为每个脚本生成类型声明文件.d.ts
+    "declaration": true,
+
+    // 设置生成的类型声明文件存放目录
+    "declarationDir": "dist/types",
+
+    // 设置是否生成类型声明文件的映射文件
+    "declarationMap": true,
+
+    // 设置是否在编译结果的文件头添加字节顺序标志 BOM
+    "emitBOM": false,
+
+    // 设置是否只生成类型声明文件，而不生成 JavaScript 文件
+    "emitDeclarationOnly": false,
+
+    // esModuleInterop 修复了一些 CommonJS 和 ES6 模块之间的兼容性问题
+    // 注意，打开esModuleInterop，将自动打开allowSyntheticDefaultImports。
+    "esModuleInterop": true,
+
+    // 设置可选属性不能赋值为undefined
+    "exactOptionalPropertyTypes": true,
+
+    // 设置是否强制使用一致的文件名大小写，即设置文件名是否为大小写敏感
+    "forceConsistentCasingInFileNames": true,
+
+    // 让 TypeScript 项目构建时产生文件tsbuildinfo，从而完成增量构建
+    "incremental": true,
+
+    // 设置是否生成 SourceMap 文件
+    "sourceMap": true,
+
+    // 在 SourceMap 里面设置 TypeScript 源文件的位置
+    // "sourceRoot": "./",
+
+    // 指定 SourceMap 文件的位置，而不是默认的生成位置
+    // 这里设置为空字符串，表示生成的 SourceMap 文件会和编译后的 JS 文件放在同一个目录
+    // mapRoot并不能控制 SourceMap 文件生成的位置，它只是告诉编译器将 SourceMap 文件放在哪里
+    "mapRoot": "",
+
+    // 设置将 SourceMap 文件写入编译后的 JS 文件中，否则会单独生成一个.js.map文件
+    "inlineSourceMap": false,
+
+    // 设置是否将 TypeScript 源码写入编译后的 JS 文件中，方便查看
+    // 要求 sourceMap 或 inlineSourceMap 至少打开一个
+    "inlineSources": true,
+
+    // 设置是否允许每个文件作为单独的模块存在，不能有顶层的 await 或 import 语句
+    "isolatedModules": false,
+
+    // 设置 JSX 代码的生成模式
+    "jsx": "react",
+
+    // 描述项目需要加载的 TypeScript 内置类型描述文件
+    // 跟三斜线指令/// <reference lib="" />作用相同
+    "lib": ["ES2015", "DOM"],
+
+    // 设置编译时在终端显示，生成了哪些文件
+    "listEmittedFiles": false,
+
+    // 设置编译时在终端显示，参与本次编译的文件列表
+    "listFiles": false,
+
+    // 指定编译出来的 JavaScript 代码的 ECMAScript 版本，比如es2021，默认是es3
+    "target": "ES2015",
+
+    // 指定编译后的文件存放目录
+    "outDir": "dist",
+
+    // 设置源码脚本所在的目录，主要跟编译后的脚本结构有关
+    // rootDir对应目录下的所有脚本，会成为输出目录里面的顶层脚本
+    // "rootDir": "src",
+
+    // 设置多个源码脚本所在的目录
+    // rootDirs把多个不同目录，合并成一个虚拟目录，便于模块定位
+    // "rootDirs": ["src"],
+
+    // 指定编译产物的模块格式
+    // 默认值与target属性有关，如果target是ES3或ES5，它的默认值是commonjs，否则就是ES6/ES2015
+    "module": "es6",
+
+    // 设置模块解析策略
+    "moduleResolution": "bundler",
+
+    // 设置模块的后缀名
+    "moduleSuffixes": [],
+
+    // 设置换行符
+    "newLine": "lf",
+
+    // 设置是否产生编译结果，如果不生成，TypeScript 编译就纯粹作为类型检查了，不会生成 JS 文件
+    "noEmit": false,
+
+    // 设置是否禁止生成 helper 函数，比如__extends、__assign
+    "noEmitHelpers": false,
+
+    // 设置是否禁止在有错误的情况下生成编译结果
+    "noEmitOnError": true,
+
+    // 设置是否对没有break语句（或者return和throw语句）的 switch 分支报错
+    // 即case代码里面必须有终结语句（比如break）
+    "noFallthroughCasesInSwitch": true,
+
+    // 设置是否要求函数任何情况下都必须返回一个值，即函数必须有return语句
+    "noImplicitReturns": true,
+
+    // 设置是否允许未使用的局部变量，为true时，启用检查，为false时，禁用检查
+    "noUnusedLocals": false,
+
+    // 设置是否允许未使用的函数参数，为true时，启用检查，为false时，禁用检查
+    "noUnusedParameters": false,
+
+    // 设置将所有非模块的全局文件，编译在同一个文件里面
+    // 只有在module属性为None、System、AMD时才生效，并且不能用来打包 CommonJS 或 ES6 模块
+    // "outFile": "dist/all.bundle.js",
+
+    // 设置模块名和模块路径的映射，也就是 TypeScript 如何导入require或imports语句加载的模块
+    "paths": {
+      "@/*": ["src/*"],
+      "@u/*": ["src/utils/*"]
+    },
+
+    // 设置是否保留const enum
+    "preserveConstEnums": false,
+
+    // 设置美化输出终端的编译信息，默认为true
+    "pretty": true,
+
+    // 设置是否删除注释，默认为false
+    "removeComments": true,
+
+    // 设置是否允许 import 命令导入 JSON 文件
+    "resolveJsonModule": true,
+
+    // 设置编译时，在终端输出模块解析的具体步骤，默认为false
+    // 设置为true时，会输出每一个模块解析的步骤，日志很多，建议不要打开
+    "traceResolution": false,
+
+    // 设置类型模块所在的目录，默认是node_modules/@types
+    // 该目录里面的模块会自动加入编译，一旦指定了该属性，就不会再用默认值node_modules/@types里面的类型模块
+    // 数组的每个成员就是一个目录，它们的路径是相对于tsconfig.json位置
+    // "typeRoots": ["./node_modules/@types", "./types"],
+
+    // 默认情况下，typeRoots目录下所有模块都会自动加入编译，如果指定了types属性，那么只有其中列出的模块才会自动加入编译
+    // 如果为空数组，就表示不会自动将所有@types模块加入编译
+    // "types": [],
+
+    // 设置是否使用ES2022的class字段初始化方式
+    "useDefineForClassFields": true,
+
+    // 打开 TypeScript 的严格检查，默认为false，这个设置相当于同时打开以下的一系列设置
+    // alwaysStrict
+    // strictNullChecks
+    // strictBindCallApply
+    // strictFunctionTypes
+    // strictPropertyInitialization
+    // noImplicitAny
+    // noImplicitThis
+    // useUnknownInCatchVariables
+    "strict": false,
+
+    // 指定是否使用严格模式，开启后，会在编译产物的头部添加use strict
+    "alwaysStrict": true,
+
+    // 设置是否启用严格的 null 检查
+    // 不打开strictNullChecks的情况下，一个变量不管类型是什么，都可以赋值为undefined或null
+    // 打开之后，一个变量不管类型是什么，都不能赋值为undefined或null
+    "strictNullChecks": true,
+
+    // 设置是否启用严格绑定检查
+    // 设置是否对函数的bind()、call()、apply()这三个方法进行类型检查
+    "strictBindCallApply": true,
+
+    // 设置是否对函数参数进行更严格的参数检查
+    // 具体来说，如果函数 B 的参数是函数 A 参数的子类型，那么函数 B 不能替代函数 A
+    "strictFunctionTypes": true,
+
+    // 设置类的实例属性都必须初始化，包括以下几种情况
+    // 1、设为undefined类型
+    // 2、显式初始化
+    // 3、在构造函数里面初始化
+    "strictPropertyInitialization": true,
+
+    // 设置当一个表达式没有明确的类型描述、且编译器无法推断出具体类型时，是否允许将它推断为any类型
+    // 是一个布尔值，默认为true，即只要推断出any类型就报错
+    "noImplicitAny": true,
+
+    // 设置如果this被推断为any类型是否报错
+    "noImplicitThis": true,
+
+    // 设置catch语句捕获的try抛出的返回值类型，从any变成unknown
+    // 这带来的变化就是使用err之前，必须缩小它的类型，否则会报错
+    "useUnknownInCatchVariables": true,
+  },
+
+  // 指定所要编译的文件列表，既支持逐一列出文件，也支持通配符
+  "include": ["src/**/*"],
+
+  // 指定哪些文件不需要编译
+  "exclude": ["node_modules"]
+
+  // 指定所要继承的配置文件，可以是本地文件，也可以是npm包中的配置文件
+  // "extends": "./tsconfig.json",
+
+  // 指定所要包含的文件，优先级高于exclude
+  // "files": ["src/demo/index.ts"],
+
+  // 指定所要引用的项目，通常用于多项目编译
+  // "references": [],
+}
